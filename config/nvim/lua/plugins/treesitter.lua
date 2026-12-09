@@ -16,6 +16,7 @@ local parsers = {
   'elixir',
   'elm',
   'erlang',
+  'fsharp',
   'git_config',
   'git_rebase',
   'gitcommit',

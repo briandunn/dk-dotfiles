@@ -24,6 +24,8 @@ local packages = {
   'dprint',
   'elm-language-server',
   'eslint-lsp',
+  -- F# (needs dotnet on PATH)
+  'fsautocomplete',
   'gopls',
   'go-debug-adapter',
   'goimports',
