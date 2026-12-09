@@ -48,6 +48,8 @@ M.setup = function()
   -- their configs should be in lsp/<server_name>.lua
   vim.lsp.enable 'dexter'
   vim.lsp.enable 'denols'
+  -- not from mason: ruby-lsp must run with the project's Ruby (see after/lsp/ruby_lsp.lua)
+  vim.lsp.enable 'ruby_lsp'
 end
 
 return M
