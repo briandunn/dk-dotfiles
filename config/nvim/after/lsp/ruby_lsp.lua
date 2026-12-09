@@ -2,7 +2,7 @@
 -- Ruby (and the ruby-lsp gem installed for it), even when Neovim was started
 -- from another directory. ruby-lsp needs the project's Ruby and bundle to
 -- index gems, which go-to-definition depends on.
--- Install per Ruby version: `gem install ruby-lsp`
+-- Installed into each new Ruby by mise via ~/.default-gems (dotfiles: default-gems).
 ---@type vim.lsp.Config
 return {
   cmd = function(dispatchers, config)

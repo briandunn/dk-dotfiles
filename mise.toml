@@ -66,6 +66,7 @@ press_and_hold = false
 "~/.config/raycast/skills" = "raycast/skills"
 "~/.aliases" = "aliases"
 "~/.ctags" = "ctags"
+"~/.default-gems" = "default-gems"
 "~/.gemrc" = "gemrc"
 "~/.gitconfig" = "gitconfig"
 "~/.gitignore" = "gitignore"
