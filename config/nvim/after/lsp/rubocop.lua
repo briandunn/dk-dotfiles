@@ -13,6 +13,9 @@ return {
       -- ruby-lsp detects .standard.yml and handles Standard diagnostics natively.
       return
     end
-    on_dir(vim.fs.dirname(vim.fs.find({ '.rubocop.yml', 'Gemfile', '.git' }, { path = fname, upward = true })[1]))
+    local marker = vim.fs.find({ '.rubocop.yml', 'Gemfile', '.git' }, { path = fname, upward = true })[1]
+    if marker then
+      on_dir(vim.fs.dirname(marker))
+    end
   end,
 }
